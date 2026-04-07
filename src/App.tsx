@@ -1,0 +1,1 @@
+export default function App(){ return <h1>비단 홈페이지</h1> }
